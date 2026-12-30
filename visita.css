@@ -219,7 +219,6 @@ progress{height:6px;width:210px;accent-color:var(--olive)}
   .flag{font-size:.8125rem;top:calc(86px + env(safe-area-inset-top))}
   .live .caption{bottom:14px}
   .caption:has(.long) .controls{align-self:flex-end}
-  .send svg[role=img]{width:min(185px,24dvh);height:auto}
   .images:not(.compare){touch-action:pan-y pinch-zoom}
   .styles .preview{aspect-ratio:1.28}
   .actions .quiet[aria-pressed=true]{font-size:.8125rem;gap:4px;padding-inline:5px}

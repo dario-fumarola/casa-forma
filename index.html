@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f9f8f3">
+  <meta name="robots" content="noindex,nofollow,noarchive,noimageindex,nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob: 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob: data:; font-src 'self' data:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Casa Forma · Visita interattiva</title>
+  <meta name="description" content="Visita la casa, confronta il prima e il dopo e prova tre idee di ristrutturazione in 3D.">
+  <meta property="og:title" content="Casa Forma · Visita interattiva">
+  <meta property="og:description" content="Una casa, tre idee di ristrutturazione. Scopri le stanze e confronta il prima e il dopo.">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dariofumarola.com/casa-forma/invito.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="segno.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icona.png">
+  <link rel="preload" href="serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="visita.css?v=b3939b15db27">
+  <script defer src="avvio.js?v=b3939b15db27"></script>
+</head>
+<body>
+  <div id="root" data-version="b3939b15db27">
+    <main class="welcome">
+      <img width="66" height="66" src="segno.svg" alt="">
+      <h1>Casa Forma</h1>
+      <p role="status" id="message">Apro la visita…</p>
+      <noscript>Attiva JavaScript per esplorare la casa.</noscript>
+      <button id="retry" hidden>Riprova</button>
+    </main>
+  </div>
+</body>
+</html>
